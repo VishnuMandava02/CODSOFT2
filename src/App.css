@@ -1,0 +1,187 @@
+/* src/App.css */
+body {
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Ensures full vertical coverage */
+  width: 100vw;            /* Ensures full horizontal coverage */
+}
+
+.game-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* Provides consistent spacing between all elements */
+}
+
+/* Title Style */
+.game-title {
+  color: #38bdf8;
+  font-size: 2.5rem;
+  margin: 100px; /* Removes default margins to fix top-sticking */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Scoreboard Styles */
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+  width: 320px;
+  background-color: #1e293b;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  margin: 0;
+}
+
+.score-item {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  max-width: 80px;
+  word-wrap: break-word;
+}
+
+.score-item span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* Setup Overlay Styles */
+.setup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.setup-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #38bdf8;
+  width: 300px;
+}
+
+.setup-popup h2 {
+  color: #f8fafc;
+  margin: 0;
+  text-align: center;
+}
+
+.setup-popup input {
+  padding: 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  color: white;
+  border-radius: 4px;
+}
+
+/* Win Overlay Styles */
+.win-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.win-popup {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #38bdf8;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Game Controls */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.controls select {
+  background-color: #1e293b;
+  color: #38bdf8;
+  padding: 8px 10px;
+  border: 1px solid #38bdf8;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  font-weight: bold;
+}
+
+/* Grid & Squares */
+.game-container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  margin: 0;
+}
+
+.square {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.square:hover {
+  background-color: #334155;
+}
+
+.player-color { color: #38bdf8; }
+.opponent-color { color: #f43f5e; }
+
+/* Buttons */
+.play-again-btn {
+  padding: 10px 25px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.undo-btn {
+  margin: 0;
+  padding: 10px 20px;
+  background-color: #334155;
+  color: #f8fafc;
+  border: 1px solid #38bdf8;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
